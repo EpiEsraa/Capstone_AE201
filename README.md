@@ -177,3 +177,8 @@ uv run --locked jupyter nbconvert --to notebook --execute wadi_capstone.ipynb --
 Or open `wadi_capstone.ipynb` in Jupyter or Colab and run all cells. It reads `data/wadi_renewals.csv`, or the course's copy from GitHub if that file is absent (byte-for-byte the same file). The notebook writes nothing to disk; every result is shown in place, and it is committed with its outputs. The figures above were exported from the executed notebook.
 
 Environment: `uv.lock`, with Python 3.13, numpy 2.5.5, pandas 3.1.2, scikit-learn 1.9.1 and matplotlib 3.11.2. Seed 42 (models and bootstrap). Data SHA-256 `c865aa32…d84f88`, printed in the notebook's last cell. Re-running from a clean copy reproduces every number in this README.
+
+Machine learning capstone project developed as part of the Advanced Machine
+Learning Methods training program at SDAIA Academy.
+- SDAIA Academy: https://github.com/SDAIAAcademy
+- Course Resources: https://github.com/SDAIAAcademy/ae-201
